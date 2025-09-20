@@ -1,0 +1,285 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  max-width: 1196px;
+  margin: 0 auto;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+.logo {
+  max-width: 268.01px;
+}
+.navlinks > ul {
+  display: flex;
+  justify-content: flex-end;
+  gap: 25px;
+}
+
+.navlinks > ul > li > a {
+  color: rgba(115, 115, 115, 1);
+}
+
+.navlinks > ul > li > a:hover {
+  color: rgb(20, 72, 214);
+}
+
+.section1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info > h1 {
+  font-size: 50px;
+}
+
+.info > button {
+  width: 179px;
+  padding: 16px;
+  border-radius: 7px;
+  border: none;
+  margin-top: 58px;
+  cursor: pointer;
+  background: linear-gradient(
+    to right,
+    rgba(212, 20, 90, 0.9),
+    rgba(46, 49, 146, 0.9)
+  );
+}
+
+.info > button:hover {
+  transition: all 1s;
+  width: 179px;
+  padding: 16px;
+  border-radius: 7px;
+  border: none;
+  margin-top: 58px;
+  background: linear-gradient(
+    to right,
+    rgba(74, 193, 113, 0.9),
+    rgba(207, 215, 54, 0.9)
+  );
+}
+
+.h1-wrapper{
+  max-width: 100%;
+  text-align: center;
+  padding-bottom: 120px;
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 100%;
+  padding-right: 50px;
+
+}
+
+span {
+  color: blueviolet;
+}
+
+.section2 {
+  display: flex;
+  gap: 61px;
+}
+.card {
+  box-shadow: 0px 0px 40px 0px rgba(184, 0, 95, 0.2);
+  border-radius: 9px;
+  /* margin-bottom: 225px; */
+  cursor: pointer;
+}
+
+.card:hover {
+  box-shadow: 0px 0px 40px 0px rgba(184, 0, 95, 0.2);
+  border-radius: 9px;
+  margin-bottom: 225px;
+  background-color: rgba(0, 0, 0, 0.066);
+}
+
+.card > img {
+  border-radius: 9px 9px 0 0;
+}
+.card > h1 {
+  font-size: 36px;
+  padding: 25px 0 25px 22px;
+}
+
+.card > p {
+  font-size: 14px;
+  padding: 0 0 25px 22px;
+  max-width: 296px;
+  color: rgba(118, 118, 118, 1);
+}
+
+.section3 {
+  max-width: 100%;
+  height: 357px;
+  display: flex;
+  gap: 63px;
+  justify-content: space-around;
+  padding-top: 76px;
+  margin-bottom: 149px;
+  background: linear-gradient(
+    to right,
+    rgba(212, 20, 90, 0.4),
+    rgba(46, 49, 146, 0.4)
+  );
+}
+
+.info-card {
+  margin-top: 28px;
+  max-width: 436px;
+  height: 187px;
+  background-color: rgba(255, 255, 255, 1);
+  text-align: center;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.info-card:hover {
+  margin-top: 98px;
+  max-width: 436px;
+  height: 187px;
+  background-color: rgba(255, 255, 255, 0.786);
+  text-align: center;
+  border-radius: 9px;
+}
+
+.info-card > p {
+  width: 399px;
+  padding: 63px 40px;
+  color: rgba(118, 118, 118, 1);
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  gap: 141px;
+  margin-bottom: 100px;
+}
+
+.footer__card {
+  max-width: 224px;
+}
+.footer__card1 {
+  max-width: 204px;
+}
+.footer__card1 > p {
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.footer__card1 > p:hover {
+  padding: 10px 0;
+  cursor: pointer;
+  color: rgb(20, 72, 214);
+}
+.footer__card > p {
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.footer__card > p:hover {
+  padding: 10px 0;
+  cursor: pointer;
+  color: rgb(20, 72, 214);
+}
+.number {
+  opacity: 0.7;
+}
+
+/* _________________css end________________ */
+
+@media (max-width: 1318px) {
+  
+
+  .container {
+    max-width: 768px;
+    margin: 0 auto;
+    margin-left: 150px;
+  }
+
+  a {
+    display: none;
+  }
+
+  nav{
+    max-width: 200px;
+    margin-bottom: -100px;
+  }
+    
+  .h1-wrapper{
+    margin-left:200px;
+  }
+  
+  footer {
+    flex-wrap: wrap;
+    max-width: 408px;
+    margin-left: 330px;
+  }
+
+  .section3 {
+    max-width: 668px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    height: 100%;
+    margin-left: 270px;
+    padding-bottom: 76px;
+  }
+
+  .info-card > p {
+    max-width: 536px;
+  }
+
+  body {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .section2 {
+    max-width: 718px;
+    margin-left: 200px;
+    flex-wrap: wrap;
+  }
+}
+
+  /* _______________________media-1 end________________ */
+
+@media (max-width:768px){
+  .container{
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .section1{
+    margin: 0 auto;
+    margin-left: 200px;
+  }
+  
+  .info{
+    text-align: center;
+  }
+  
+  .section1 img{
+    display: none;
+  }
+
+  
+
+  nav{
+    margin: 0 auto;
+    margin-left: 200px;
+    margin-bottom: 50px;
+  }
+
+}
